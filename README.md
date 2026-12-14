@@ -31,7 +31,7 @@ Add `?seed=YOURSEED` to replay the same evening.
 
 - `game/index.html` — the whole game (canvas art, WebAudio sound, zero external assets)
 - `main.ts` — entry point; stages the game and builds the dossier via `vendor/makefun-game.ts`
-- `screenshots/` — captures of the game running (base64 mirrors in `shots-src/` for text-only transports)
+- `screenshots/` — captures of the game running: charging a cast, the bite, the fight, and the Mooncarp card
 
 ---
 
